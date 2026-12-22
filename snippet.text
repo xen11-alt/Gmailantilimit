@@ -1,0 +1,19 @@
+EmailAntiLimitApp/
+├── app/
+│   ├── src/
+│   │   └── main/
+│   │       ├── java/com/emailantilimit/
+│   │       │   └── MainActivity.java
+│   │       ├── res/
+│   │       │   ├── layout/
+│   │       │   │   └── activity_main.xml
+│   │       │   └── values/
+│   │       │       └── strings.xml
+│   │       └── AndroidManifest.xml
+│   └── build.gradle
+├── build.gradle
+├── settings.gradle
+├── gradle.properties
+└── .github/
+    └── workflows/
+        └── build-apk.yml
